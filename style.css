@@ -1,0 +1,258 @@
+
+.nav-link:hover{
+    background: #fff;
+    border-radius: 2vh;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:#fff8ef;
+}
+
+.hero-image{
+    width:100%;
+    max-width:550px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.hero h1{
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+@media(max-width:992px){
+
+.hero{
+  text-align:center;
+  padding:60px 0;
+}
+
+.hero-image{
+margin-top:40px;
+}
+
+}
+
+
+
+
+
+.card{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.2) ;
+}
+
+.card-img-top{
+    height: 220px;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+section img{
+    transition: .3s;
+}
+
+section img:hover{
+    transform: scale(1.03);
+}
+
+
+
+
+
+
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.rounded-circle{
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+.gallery-img{
+
+    height:250px;
+
+    width:100%;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.gallery-img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.3);
+
+}
+
+
+
+
+footer a{
+    transition: 0.3s;
+}
+
+footer a:hover{
+    color: #ffc107 ;
+    padding-left: 5px;
+}
+
+footer p{
+    color: #dcdcdc;
+}
+
+
+
+
+
+
+/* login css */
+
+
+
+body{
+
+    background:#fff8ef;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.login-section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:40px 0;
+
+}
+
+.object-fit-cover{
+
+    object-fit:cover;
+
+}
+
+.row{
+
+    background:white;
+
+}
+
+.input-group-text{
+
+    background:#ffc107;
+
+    color:white;
+
+    border:none;
+
+}
+
+.form-control{
+
+    box-shadow:none !important;
+
+}
+
+.btn-warning{
+
+    transition:.3s;
+
+}
+
+.btn-warning:hover{
+
+    transform:translateY(-2px);
+
+}
+
+@media(max-width:992px){
+
+.login-section{
+
+padding:20px;
+
+}
+
+}
+
+
+
+
+
+
+.order{
+    background-color: rgb(255, 191, 0);
+    color: #fff;
+}
+
+.dark{
+    background:black;
+    color:white;
+}
+
+
+
+
+/* dark-theme */
+
+.dark-theme{
+    background-color:#121212;
+    color:white;
+}
+
+.dark-theme .navbar{
+    background:#1f1f1f 
+}
+
+.dark-theme .hero{
+    background-color: #121212;
+}
+
+.dark-theme .card{
+    background:#2c2c2c;
+    color:white;
+}
+
+.dark-theme footer{
+    background:black 
+}
